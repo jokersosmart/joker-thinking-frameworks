@@ -42,6 +42,10 @@ flowchart TB
 
 三個核心框架是**串接**關係，不是替代關係：4! 產出廣度，遞迴把廣度收成深度，想清楚分析負責前後兩端的定義與收尾。費米與決策案例是橫向的**校準器**，用來檢查你的數字感與判斷品質。
 
+![五個模組與路由關係](assets/architecture.png)
+
+（原始檔：[assets/architecture.mmd](assets/architecture.mmd)，可用 mermaid 重新渲染。）
+
 ## 三種用法
 
 **一、只讀（當方法書）**

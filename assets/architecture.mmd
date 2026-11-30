@@ -1,0 +1,26 @@
+flowchart LR
+    Q["問題或材料"] --> R{"深度判斷<br/>代價 ÷ 工時"}
+
+    R -->|"可逆、自己"| F["01 四階分析<br/>快速版：三題＋行動"]
+    R -->|"有他人、要排步驟"| S["01 四階分析<br/>標準版：4! 矩陣"]
+    R -->|"難回頭、反覆卡住"| D["02 遞迴引擎<br/>4! × 五何法"]
+
+    S -->|"需要追根因"| D
+    F --> C
+    S --> C
+    D --> C["03 想清楚分析<br/>固理分類＋證據分級<br/>＋遷移與護欄"]
+
+    C --> L["下一次的 Library"]
+
+    FE["05 費米估算<br/>數量級校準"] -.-> S
+    DC["04 決策案例庫<br/>機率與偏誤校準"] -.-> C
+
+    style Q fill:#111827,stroke:#111827,color:#ffffff
+    style R fill:#fef3c7,stroke:#d97706,color:#78350f
+    style F fill:#dcfce7,stroke:#16a34a,color:#14532d
+    style S fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style D fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    style C fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+    style L fill:#111827,stroke:#111827,color:#ffffff
+    style FE fill:#f0fdfa,stroke:#0d9488,color:#134e4a
+    style DC fill:#fdf2f8,stroke:#db2777,color:#831843

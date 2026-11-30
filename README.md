@@ -26,13 +26,13 @@
 
 ```mermaid
 flowchart TB
-    subgraph 廣度
+    subgraph L1["廣度層"]
         A["01 四階分析 4!<br/>兩面 × 三階段 × 四元素"]
     end
-    subgraph 深度
+    subgraph L2["深度層"]
         B["02 遞迴分析<br/>五何法 → 根因 → 新主題"]
     end
-    subgraph 調度
+    subgraph L3["調度層"]
         C["03 想清楚分析<br/>七尺度 + 證據分級 + 固理 + 遷移"]
     end
     A --> B --> C

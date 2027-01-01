@@ -87,11 +87,14 @@
 python3 /home/ubuntu/skills/skill-creator/scripts/quick_validate.py .
 ```
 
-執行分析稿品質檢查：
+執行深度分析稿的**結構檢查**（不是事實核實或熟練度驗收）：
 
 ```bash
-python3 scripts/validate_analysis.py examples/背負3.8億債務逐字稿深度分析.md
+python3 scripts/validate_analysis.py 新完成的分析稿.md
+python3 -m unittest discover -s tests -v
 ```
+
+檢查以 [輸出規格](references/output-spec.md) 的 12 個區塊為準：同層、依序、具獨立內容的 Markdown ATX 標題（如 `## 四、一頁結論`）、必要子欄位及有內容的證據標記，可接受同義章名與有明確原因的「不適用／資料不足」。僅有關鍵字、空模板、目錄連結、表格欄名、程式碼圍欄或 HTML 註解不算完成。簡版、只有主題地圖、原始素材及舊版分析不是此深度檢查的完成稿；舊案例保留原文，不自動改寫。結構 PASS 不表示推論成立、來源可信、學會了或可直接遷移；仍需核對原文索引、驗證假設及實際成果。此標準函式庫檢查器不是完整 Markdown 解析器，也不能辨認任意語意重述。
 
 ## 目前案例
 
